@@ -1,3 +1,5 @@
+
+
 # ths-vueCli3.0
 
 基于 Vue-cli3.0 打造的 Vue 项目脚手架
@@ -19,7 +21,7 @@
 ### 推荐通过 `ths-cli` 脚手架下载使用
 
 ```
-npm install ths-clis -g
+npm install ths-cli -g
 ```
 
 ## 全局安装`vue-cli3`(先卸载 vue-cli 旧版本)
